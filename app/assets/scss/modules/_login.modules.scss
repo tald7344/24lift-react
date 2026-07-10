@@ -1,0 +1,86 @@
+.login-section {
+    background-color: $footer_grey;
+    .login_box_area {
+      padding: 100px 0;
+      @include sm-mobile {
+        padding: 50px 0;
+      }
+      .login_box_img {
+        margin-right: -30px;
+        position: relative; 
+        img { width: 100%; }
+        &:before {
+          position: absolute;
+          left: 0;
+          top: 0;
+          height: 100%;
+          width: 100%;
+          content: "";
+          background: #000;
+          opacity: .5; 
+        }
+        .hover {
+          position: absolute;
+          top: 50%;
+          left: 0px;
+          text-align: center;
+          width: 100%;
+          transform: translateY(-50%); 
+          h4 {
+            font-size: 24px;
+            color: #fff;
+            margin-bottom: 15px; 
+          }
+          p {
+            max-width: 380px;
+            margin: 0px auto 25px;
+            color: #fff; 
+          }
+          .primary-btn {
+            border-radius: 0px;
+            line-height: 38px;
+            text-transform: uppercase; 
+            &:hover:before { left: 260px; }
+          }
+        }
+      }
+      .login_form_inner {
+        // box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.07);
+        // box-shadow: 0px 10px 30px 0px rgb(255 255 255 / 12%);
+        height: 100%;
+        text-align: center;
+        padding-top: 115px; 
+        padding-bottom: 100px; 
+        background-color: #fff;
+        @include tablet {
+          padding-top: 80px;
+          padding-bottom: 65px;
+        }
+        @include sm-mobile {
+          padding-top: 65px;
+          padding-bottom: 50px;
+        }
+        .login_form {
+          max-width: 385px;
+          margin: auto;
+          .sign-up-direct-link {
+            color: #777777;
+            a {
+              font-size: 14px;
+              color: $medium-red;
+              font-family: "Roboto", sans-serif;
+              margin-top: 10px;
+              display: inline-block; 
+            }
+          }
+          a {
+            font-size: 14px;
+            color: #777777;
+            font-family: "Roboto", sans-serif;
+            margin-top: 20px;
+            display: block; 
+          }
+        }
+      }
+    }
+  }

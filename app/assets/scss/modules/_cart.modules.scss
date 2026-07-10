@@ -1,0 +1,195 @@
+.shopping-cart-area .table-content table th,
+.shopping-cart-area .table-content table td {
+    text-align: center;
+
+}
+
+.shopping-cart-area .table-content table td {
+    vertical-align: middle;
+}
+
+.shopping-cart-area .table-content table th,
+.shopping-cart-area .table-content table td a {
+    color: #000;
+    white-space: nowrap;
+}
+
+.shopping-cart-area .table-content table td .cart-plus-minus {
+    float: none;
+    margin: 0 auto;
+}
+
+.shopping-cart-area .table-content table td.product-subtotal {
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+    color: #414141;
+}
+
+.shopping-cart-area .table-content table td.li-product-company a,
+.shopping-cart-area .table-content table td.li-product-name a {
+    color: #000;
+}
+
+.shopping-cart-area .table-content table td.li-product-company:hover a,
+.shopping-cart-area .table-content table td.li-product-name:hover a {
+    color: $custom-red;
+}
+
+.shopping-cart-area .table-content table td.li-product-remove:hover i {
+    transition: all 0.5s ease;
+    color: #555;
+    cursor: pointer;
+}
+
+.shopping-cart-area .coupon-all {
+    margin-top: 30px;
+}
+
+.shopping-cart-area .coupon {
+    float: left;
+}
+
+.shopping-cart-area .coupon input {
+    background-color: transparent;
+    border: 1px solid #ddd;
+    color: #333;
+    font-size: 13px;
+    border-radius: 0;
+    height: 42px;
+    width: 120px;
+}
+
+.shopping-cart-area .coupon-all input.button {
+    background-color: #333;
+    border: 0 none;
+    border-radius: 2px;
+    color: #fff;
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    height: 42px;
+    letter-spacing: 1px;
+    line-height: 42px;
+    padding: 0 25px;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in-out 0s;
+    width: inherit;
+}
+
+.shopping-cart-area .coupon-all input.button:hover {
+    background: red;
+}
+
+.shopping-cart-area .coupon2 {
+    float: right;
+}
+
+.shopping-cart-area .cart-page-total {
+    padding-top: 30px;
+}
+
+.shopping-cart-area .cart-page-total > h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.shopping-cart-area .cart-page-total > ul {
+    border: 1px solid #ddd;
+}
+
+.shopping-cart-area .cart-page-total > ul > li {
+    list-style: none;
+    font-size: 15px;
+    color: #252525;
+    padding: 10px 30px;
+    border-bottom: 1px solid #ebebeb;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+
+.shopping-cart-area .cart-page-total ul > li > span {
+    float: right;
+}
+
+.shopping-cart-area .cart-page-total li:last-child {
+    border-bottom: 0;
+}
+
+.shopping-cart-area .cart-page-total > a {
+    background-color: $light_grey;
+    border-color: $light_grey;
+    color: #fff;
+    display: inline-block;
+    padding: 10px 20px;
+    text-transform: capitalize;
+    transition: all 0.3s ease 0s;
+    text-decoration: none;
+  }
+  
+  .shopping-cart-area .cart-page-total > a:hover {
+    text-decoration: underline;
+    background-color: $light_grey;
+    border-color: $light_grey;
+  }
+
+.cart-plus-minus {
+    // float: left;
+    margin-right: 15px;
+    position: relative;
+    width: 76px;
+    text-align: left;
+    border: 0;
+    &.small-design { margin: 0; }
+}
+
+.cart-plus-minus .cart-plus-minus-box {
+    border: 1px solid #e1e1e1;
+    color: #242424;
+    height: 46px;
+    text-align: center;
+    width: 3rem;
+    padding: 0;
+    background: #fff;
+    &.small-design {
+        height: 34px;
+        line-height: 34px;
+    }
+}
+
+.cart-plus-minus .dec.qtybutton,
+.cart-plus-minus .inc.qtybutton {
+    cursor: pointer;
+    height: 23px;
+    line-height: 20px;
+    position: absolute;
+    text-align: center;
+    transition: all 0.3s ease-in-out 0s;
+    width: 28px;
+    border: 0;
+    color: #fff;
+    background-color: $grey;
+    &.small-design {
+        height: 17px;
+        line-height: 16px;
+    }
+}
+
+.cart-plus-minus .dec.qtybutton {
+    bottom: 0;
+    right: 0;
+}
+
+.cart-plus-minus .inc.qtybutton {
+    border-bottom: none;
+    top: 0;
+    right: 0;
+}
+
+.cart-plus-minus .dec.qtybutton:hover,
+.cart-plus-minus .inc.qtybutton:hover {
+    background: #686464;
+}

@@ -1,0 +1,234 @@
+// ---padding---
+@mixin paddingX($left, $right: $left) {
+    padding-left: $left;
+    padding-right: $right;
+}
+
+@mixin paddingY($top, $bottom: $top) {
+    padding-top: $top;
+    padding-bottom: $bottom;
+}
+
+// ---margin---
+@mixin marginX($left, $right: $left) {
+    margin-left: $left;
+    margin-right: $right;
+}
+
+@mixin marginY($top, $bottom: $top) {
+    margin-top: $top;
+    margin-bottom: $bottom;
+}
+
+// ---flex---
+@mixin d-flex($dir: null) {
+  display: flex;
+  
+  @if ($dir) {
+    flex-direction: $dir;
+  }
+}
+
+@mixin d-flex-with-gap($gap, $dir: null) {
+  display: flex;
+  flex-direction: $dir;
+  gap: $gap;
+}
+
+@mixin d-flex-center($dir: null) {
+  @include d-flex($dir);
+  align-items: center;
+}
+
+@mixin d-flex-center-with-gap($gap, $dir: null) {
+  @include d-flex-center($dir);
+  gap: $gap;
+}
+
+@mixin d-flex-start($dir: null) {
+  @include d-flex($dir);
+  align-items: flex-start;
+}
+
+@mixin d-flex-start-with-gap($gap, $dir: null) {
+  @include d-flex-start($dir);
+  gap: $gap;
+}
+
+// ---fonts---
+// $fonts: 'Poppins-Black', 'Poppins-BlackItalic', 'Poppins-Bold', ....;
+@mixin generate-fonts-family($fonts) {
+  @each $font in $fonts {
+    @font-face {
+      font-family: #{$font};
+      src: url("app/assets/fonts/#{$font}.ttf") format("truetype");
+    }
+    .font-family-#{$font} {
+      @include rtl(font-family, $font, 'Tajawal');
+    }
+  }
+}
+
+@mixin font-family($fontFamily) {
+  @include rtl(font-family, $fontFamily, 'Tajawal');
+}
+
+@mixin font($size, $color: null) {
+  font-size: $size;
+
+  @if ($color) {
+    color: $color;
+  }
+}
+
+@mixin font-300($size, $color: null) {
+  @include font($size, $color);
+  font-weight: 300;
+}
+
+@mixin font-400($size, $color: null) {
+  @include font($size, $color);
+  font-weight: 400;
+}
+
+@mixin font-500($size, $color: null) {
+  @include font($size, $color);
+  font-weight: 500;
+}
+
+@mixin font-600($size, $color: null) {
+  @include font($size, $color);
+  font-weight: 600;
+}
+
+@mixin font-700($size, $color: null) {
+  @include font($size, $color);
+  font-weight: 700;
+}
+
+// ---breakpoints---
+/* Medium Layout: 1280px */
+@mixin xl-large {
+  @media (min-width: 1200px) {
+    @content;
+  }
+}
+  
+@mixin large {
+  @media (min-width: 992px) and (max-width: 1199.98px) {
+    @content;
+  }
+}
+
+/* Tablet Layout: 768px */
+@mixin medium {
+  @media (min-width: 768px) and (max-width: 991.98px) {
+    @content;
+  }
+}
+  
+/* Mobile Layout: 320px */
+@mixin tablet {
+  @media (min-width: 576px) and (max-width: 767.98px) {
+    @content;
+  }
+}
+  
+/* Wide Mobile Layout: 480px */
+@mixin wide-mobile {
+  @media (min-width: 480px) and (max-width: 767.98px) {
+    @content;
+  }
+}
+  
+/* Thin Mobile Layout: 575px */
+@mixin sm-mobile {
+  @media (max-width: 575.98px) {
+    @content;
+  }
+}
+
+/* Custom Media Queries */
+@mixin cmq($min, $max) {
+  @media (min-width: $min) and (max-width: $max) {
+    @content;
+  }
+}
+
+@mixin cmq-min($min) {
+  @media screen and (min-width: $min) {
+    @content;
+  }
+}
+
+@mixin cmq-max($max) {
+  @media screen and (max-width: $max) {
+    @content;
+  }
+}
+
+// ---transition---
+@mixin transition($all, $time, $type) {
+    -webkit-transition: $all $time $type;
+    -moz-transition: $all $time $type;
+    -o-transition: $all $time $type;
+    transition: $all $time $type;
+}
+
+// ---scrollers---
+@mixin vertical-scrollbar($width, $bgTrack, $bgTumb, $bgHover) {
+  &::-webkit-scrollbar { width: $width; }
+  &::-webkit-scrollbar-track { background: $bgTrack; }
+  &::-webkit-scrollbar-thumb { background: $bgTumb; border-radius: 10px; }
+  &::-webkit-scrollbar-thumb:hover { background: $bgHover; }
+}
+
+// Usage Ex: @include horizontal-scrollbar(6px, '#2e2b2b', $gold, '#555');
+@mixin horizontal-scrollbar($height, $bgTrack, $bgTumb, $bgHover) {
+  &::-webkit-scrollbar { height: $height; }
+  &::-webkit-scrollbar-track { background: $bgTrack; }
+  &::-webkit-scrollbar-thumb { background: $bgTumb; border-radius: 10px; }
+  &::-webkit-scrollbar-thumb:hover { background: $bgHover; }
+}
+
+@mixin rtl($property, $ltr-value, $rtl-value) {
+  #{$property}: $ltr-value;
+
+  [dir=rtl] & {
+    #{$property}: $rtl-value;
+  }
+}
+
+@mixin flipHorizontally() {
+    -moz-transform: scale(1, 1);
+    -o-transform: scale(1, 1);
+    -webkit-transform: scale(1, 1);
+    transform: scale(1, 1);
+  [dir=rtl] & {
+    -moz-transform: scale(-1, 1);
+    -o-transform: scale(-1, 1);
+    -webkit-transform: scale(-1, 1);
+    transform: scale(-1, 1);
+  }
+}
+
+@mixin bannerHeight() {
+  @include xl-large { height: 70vh; }
+  @include large { height: 60vh; }
+  @include medium { height: 50vh; }
+  @include tablet { height: 40vh; }
+  @include cmq(500px, 575.98px) { height: 250px; }
+  @include cmq(400px, 499.98px) { height: 230px; }
+  @include cmq(200px, 399.98px) { height: 200px; }
+}
+
+@mixin placeholderStyle() {
+  /* Chrome/Opera/Safari */
+  ::-webkit-input-placeholder { @content; }
+  /* Firefox 19+ */
+  ::-moz-placeholder { @content; }
+  /* IE 10+ */
+  :-ms-input-placeholder { @content; }
+  /* Firefox 18- */
+  :-moz-placeholder { @content; }
+}

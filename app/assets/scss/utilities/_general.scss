@@ -1,0 +1,322 @@
+/*
+    General Classes
+    -----------------------------------------
+*/
+body {
+    @include font-family('Poppins-Regular');
+    font-display: swap;
+    @include vertical-scrollbar(8px, '#f1f1f1', $custom-red, '#555');
+}
+
+ul {
+    padding-inline: 0;
+}
+
+// input {    
+//     &::placeholder { /* Chrome/Opera/Safari */
+//       white-space:pre-line;  
+//       position:relative;
+//       top:-7px;
+      
+//     }
+//   &::-webkit-input-placeholder { /* Chrome/Opera/Safari */
+//     white-space:pre-line;  
+//     position:relative;
+//     top:-7px;
+    
+//   }
+//   &::-moz-placeholder { /* Firefox 19+ */
+//        white-space:pre-line;  
+//     position:relative;
+//     top:-7px;
+//   }
+//   &:-ms-input-placeholder { /* IE 10+ */
+//       white-space:pre-line;  
+//     position:relative;
+//     top:-7px;
+//   }
+//   &:-moz-placeholder { /* Firefox 18- */
+//        white-space:pre-line;  
+//     position:relative;
+//     top:-7px;
+//   }
+//     // @include placeholderStyle {
+//     //     white-space:pre-line;  
+//     //     position:relative;
+//     //     top:-7px;
+//     // }
+// }
+
+.responsive {
+    width: 100%;
+    height: 100%;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.form-floating>.form-control-plaintext~label::after, 
+.form-floating>.form-control:focus~label::after, 
+.form-floating>.form-control:not(:placeholder-shown)~label::after, 
+.form-floating>.form-select~label::after { background-color: transparent; }
+
+// ---weights---
+.font-low-bold {
+    font-weight: 500;
+}
+
+.font-semi-bold {
+    font-weight: 600;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+// ---static sizes---
+.font-small-10 {
+    font-size: $font_size_10;
+}
+
+.font-small-12 {
+    font-size: $font_size_12;
+}
+
+.font-medium-14 {
+    font-size: $font_size_14;
+}
+
+.font-medium-16 {
+    font-size: $font_size_16;
+}
+
+.font-large-18 {
+    font-size: $font_size_18;
+}
+
+.font-large-20 {
+    font-size: $font_size_20;
+}
+
+.font-large-24 {
+    font-size: $font_size_24;
+}
+
+.font-large-32 {
+    font-size: $font_size_32;
+}
+
+.font-large-48 {
+    font-size: $font_size_48;
+}
+
+.font-large-64 {
+    font-size: $font_size_64;
+}
+
+// ---responsive sizes---
+.font-small-9-responsive {
+    font-size: $responsive_font_size_9;
+}
+
+.font-small-10-responsive {
+    font-size: $responsive_font_size_10;
+}
+
+.font-small-12-responsive {
+    font-size: $responsive_font_size_12;
+}
+
+.font-medium-14-responsive {
+    font-size: $responsive_font_size_14;
+}
+
+.font-medium-16-responsive {
+    font-size: $responsive_font_size_16;
+}
+
+.font-large-18-responsive {
+    font-size: $responsive_font_size_18;
+}
+
+.font-large-20-responsive {
+    font-size: $responsive_font_size_20;
+}
+
+.font-larger-24-responsive {
+    font-size: $responsive_font_size_24;
+}
+
+.font-larger-32-responsive {
+    font-size: $responsive_font_size_32;
+}
+
+.font-larger-38-responsive {
+    font-size: $responsive_font_size_38;
+}
+
+.font-larger-40-responsive {
+    font-size: $responsive_font_size_40;
+}
+
+.font-larger-48-responsive {
+    font-size: $responsive_font_size_48;
+}
+
+.font-larger-50-responsive {
+    font-size: $responsive_font_size_50;
+}
+
+.font-larger-52-responsive {
+    font-size: $responsive_font_size_52;
+}
+
+.font-larger-54-responsive {
+    font-size: $responsive_font_size_54;
+}
+
+.font-larger-64-responsive {
+    font-size: $responsive_font_size_64;
+}
+
+/*
+    Colors Classes
+    -----------------------------------------
+*/
+.text-custom-red {
+    color: $custom-red;
+}
+
+.text-custom-red-with-hover {
+    color: $custom-red;
+    &:hover { color: $medium-red !important; }
+}
+
+.text-grey-v2 {
+    color: $text_grey_v2;
+}
+
+.text-lighter-grey {
+    color: $lighter_grey;
+}
+
+.bg-lighter-grey {
+    background-color: $lighter_grey;
+}
+
+.text-default-grey {
+    color: $text_default_grey;
+    &:hover { color: $custom-red !important; }
+}
+
+
+
+
+/*
+    Background Classes
+    -----------------------------------------
+*/
+.bg-custom-red {
+    background-color: $custom-red;
+}
+
+.bg-grey-v2 {
+    background-color: $text_grey_v2;
+}
+
+.bg-default-grey {
+    color: #000;
+    background-color: $text_default_grey;
+    &:hover { background-color: $custom-red !important; color: #fff; }
+}
+
+
+
+/*
+    General Classes
+    -----------------------------------------
+*/
+.gradient-red {
+    color: #fff;
+    background: $medium-red;
+    background: -webkit-linear-gradient(to bottom, $light-red-v1, $medium-red);
+    background: linear-gradient(to bottom, $light-red-v1, $medium-red);
+}
+.btn-red {
+    color: #fff;
+    background-color: $custom-red;
+    &:hover { background-color: $medium-red; color: #fff; }
+}
+
+.btn-custom-red {
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    background: $custom-red;
+    text-transform: uppercase;
+    border: none;
+    &:focus-visible { outline: none; border: 1px solid $custom-red; }
+    &:hover {
+      cursor: pointer;
+      background: $medium-red;
+      span { text-decoration: underline; }
+    }
+}
+
+.btn-custom-grey {
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    background: $light_grey;
+    text-transform: uppercase;
+    border: none;
+    &:focus-visible { outline: none; border: 1px solid $grey; }
+    &:hover {
+      cursor: pointer;
+      span { text-decoration: underline; }
+    }
+}
+
+.btn-outline-red {
+    border: 1px solid $custom-red;
+    color: $custom-red;
+    font-size: $responsive_font_size_10;
+    &:hover {
+        color: #fff;
+        background-color: $custom-red;
+        border-color: $custom-red;
+    }
+}
+
+.disabled { 
+    pointer-events: none;
+    opacity: .5;
+}
+
+.translateY-hover {
+    &:hover {
+        @include transition(all, .7s, ease);
+        transform: translateY(-5px);
+    }
+}
+
+.products-tabs {
+    .nav-tabs {
+      border-bottom: 2px solid $grey;
+      .nav-link {
+        border: none;
+        color: $text_grey;
+        &.active {
+          border-bottom: 3px solid $custom-red;
+        }
+      }
+    }
+}
+
+.my-account-client-spinner {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

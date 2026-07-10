@@ -1,0 +1,11 @@
+// Font Family Name
+$fonts: 'Poppins-Regular',
+        'Poppins-Thin', 'Poppins-ThinItalic',
+        'Poppins-Light', 'Poppins-LightItalic', 'Poppins-ExtraLight', 'Poppins-ExtraLightItalic', 
+        'Poppins-Italic', 
+        'Poppins-Medium', 'Poppins-MediumItalic', 
+        'Poppins-SemiBold', 'Poppins-SemiBoldItalic', 
+        'Poppins-Bold', 'Poppins-BoldItalic', 'Poppins-ExtraBold', 'Poppins-ExtraBoldItalic',
+        'Poppins-Black', 'Poppins-BlackItalic';
+
+@include generate-fonts-family($fonts);

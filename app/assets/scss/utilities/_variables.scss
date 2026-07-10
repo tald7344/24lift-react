@@ -1,0 +1,58 @@
+@import 'functions';
+
+$black: #000;
+$light-black: #444343;
+
+$text-color: rgb(255 255 255 / 75%);
+$custom-red: #e41a32;   // #
+$medium-red: #b61b2d;  // #
+$light-red-v1: #e81933;  // #
+$scroll-opacity-color: rgb(242 215 125 / 10%); 
+$scroll-opacity-zero-color: rgb(242 215 125 / 0); 
+$text_grey: #272727;  // #
+$text_default_grey: #212121; // # 
+$text_grey_v2: #4f4f4f; 
+$grey: #ccc;   // #
+$light_grey: #212529bf;
+$lighter_grey: rgb(228 228 228 / 38%);
+$footer_grey: #f4f3f8; 
+$footer_grey_v1: #e6e5e7; 
+$white: #fff;
+$whatsapp-color: #25d366;
+
+
+/*
+  FONTS 
+  -----------------------------------------
+*/ 
+$font_size_10: 1rem;
+$font_size_12: 1.2rem;
+$font_size_14: 1.4rem;
+$font_size_16: 1.6rem;
+$font_size_18: 1.8rem;
+$font_size_20: 2rem;
+$font_size_24: 2.4rem;
+$font_size_32: 3.2rem;
+$font_size_48: 4.8rem;
+$font_size_64: 6.4rem;
+
+/* Scaling fonts based on screen width from 375px to 1300px */
+$responsive_font_size_9: fluid(7px, 9px);
+$responsive_font_size_10: fluid(8px, 10px);
+$responsive_font_size_12: fluid(9px, 12px);
+$responsive_font_size_14: fluid(10px, 14px);
+$responsive_font_size_16: fluid(11px, 16px);
+$responsive_font_size_18: fluid(12px, 18px);
+$responsive_font_size_20: fluid(13px, 20px);
+$responsive_font_size_24: fluid(14px, 24px);
+$responsive_font_size_28: fluid(16px, 28px);
+$responsive_font_size_32: fluid(18px, 32px);
+$responsive_font_size_38: fluid(19px, 38px);
+$responsive_font_size_40: fluid(20px, 40px);
+$responsive_font_size_48: fluid(24px, 48px);
+$responsive_font_size_50: fluid(25px, 50px);
+$responsive_font_size_52: fluid(26px, 52px);
+$responsive_font_size_54: fluid(27px, 54px);
+$responsive_font_size_64: fluid(32px, 64px);
+
+
